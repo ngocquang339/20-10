@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Ngày Phụ Nữ Việt Nam 20/10!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Charm&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="name-gate-screen" class="visible">
+        <div class="background-hearts"></div>
+        <div class="gate-content">
+            <h1 class="gate-title">Món Quà Dành Tặng Riêng Mẹ</h1>
+            <p class="gate-subtitle">Nhưng trước hết, hãy điền mật khẩu nha mẹe</p>
+            <form id="gate-form">
+                <input type="text" id="gate-name-input" placeholder="Ngày cưới của bố mẹ(dd/mm/yyyy)" autocomplete="off" required>
+                <button type="submit">Tiếp tục</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="intro-screen" class="hidden">
+        <div class="background-hearts"></div>
+        <div id="above-card-message" class="hidden"></div>
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="envelope-body"></div>
+                <div class="card">
+                    <div class="card-content-initial">
+                        <h2 id="card-title">Một món quà đặc biệt...</h2>
+                        <p id="card-subtitle">...dành riêng cho mẹ. Hãy nhập câu thần chú để mở nhé:</p>
+                        <form id="name-form">
+                            <input type="text" id="name-input" placeholder="Nhập câu thần chú" autocomplete="off" required>
+                            <button type="submit">Mở quà</button>
+                        </form>
+                    </div>
+                    <div id="card-poem" class="hidden"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <div class="background-hearts"></div>
+        <header class="header">
+            <h1>Chúc Mừng Ngày Phụ Nữ Việt Nam 20/10</h1>
+            <p>Với con, hôm nay không phải là ngày duy nhất để tỏ lòng biết ơn và yêu thương mẹ, mà chỉ là thêm một cơ hội để nói rằng: Cảm ơn mẹ đã sinh thành và nuôi dưỡng con, đã luôn là chỗ dựa vững chắc và mang đến cho con những điều tuyệt vời nhất. &hearts;</p>
+            <h1>Chúc Mừng sinh nhật mẹ yêu&hearts;</h1>
+        </header>
+        <main class="photo-grid"></main>
+        <footer class="footer">
+            <p>Con không cần gì lớn lao đâu mẹ ạ. Con chỉ cần sau mỗi ngày đi làm mệt mỏi, vẫn luôn có mẹ ở bên để động viên và làm chỗ dựa tinh thần, là mọi khó khăn con đều có thể vượt qua. Mãi yêu mẹ.&hearts;  &hearts;</p>
+        </footer>
+        <audio id="bg-music" loop><source src="nhac-nen.mp3" type="audio/mpeg"></audio>
+        <button id="toggle-music" class="music-button">🎵</button>
+    </div>
+
+    <div id="wish-popup" class="hidden">
+    <div class="popup-card">
+        <span id="popup-close-btn">&times;</span>
+        <div class="popup-content"> <div class="popup-image-container">
+                <img id="popup-image" src="" alt="Ảnh pop-up"> </div>
+            <div class="popup-text-container">
+                <p id="popup-wish-text"></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
